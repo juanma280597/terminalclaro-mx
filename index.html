@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TerminalClaro MX: Comparador de Comisiones de Terminales</title>
+  <meta name="description" content="Compara gratis comisiones de Clip, Mercado Pago Point, Link de pago, SPEI y MSI en México. Calcula IVA, costo efectivo y cuánto cobrar en MXN.">
+  <link rel="canonical" href="https://terminalclaro-mx.pages.dev/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta name="theme-color" content="#0a6b4b">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:site_name" content="TerminalClaro MX">
+  <meta property="og:title" content="TerminalClaro MX: Comparador de Comisiones de Terminales">
+  <meta property="og:description" content="Compara comisiones de Clip, Mercado Pago Point, Link de pago, SPEI y MSI en México con IVA incluido. 100 % gratis y sin registro.">
+  <meta property="og:url" content="https://terminalclaro-mx.pages.dev/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="TerminalClaro MX: Comparador de Comisiones de Terminales">
+  <meta name="twitter:description" content="Calcula cuánto recibes en MXN al cobrar con Clip, Mercado Pago Point, Link de pago o SPEI.">
+
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "TerminalClaro MX",
+        "url": "https://terminalclaro-mx.pages.dev/",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "Web",
+        "inLanguage": "es-MX",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "MXN"
+        },
+        "description": "Comparador gratuito y sin registro de comisiones de terminales de pago y cobro con tarjeta en México: Clip, Mercado Pago Point, Link de pago, SPEI y Meses Sin Intereses."
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Inicio",
+            "item": "https://terminalclaro-mx.pages.dev/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Cuánto te descuentan al cobrar $1,000 con Clip o Mercado Pago Point?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Con tarifas verificadas el 22 de diciembre de 2026: en Clip tarifa regular (2.99 % + $1 + IVA) se descuentan $35.84 y recibes $964.16; con Clip tarifa promocional (2.59 % + $1 + IVA) recibes $968.80; en Mercado Pago Point estándar (3.50 % + IVA) se descuentan $40.60 y recibes $959.40."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Por qué se cobra IVA sobre la comisión de la terminal?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "En México, el procesamiento de pagos con tarjeta es un servicio gravado con 16 % de IVA. Por eso el descuento real que ves en tu depósito equivale a la comisión anunciada multiplicada por 1.16."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Es legal cobrar comisión extra al cliente por pagar con tarjeta en México?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Conforme al artículo 7 Bis de la Ley Federal de Protección al Consumidor y comunicados oficiales de Profeco, el precio exhibido debe incluir comisiones e impuestos; aplicar recargos por pagar con tarjeta puede generar multas."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al comparador</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <img class="brand-mark" src="/favicon.svg" alt="" width="32" height="32">
+        <span>TerminalClaro <span class="brand-mx">MX</span></span>
+      </a>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="menu-principal">
+        Menú
+      </button>
+      <nav id="menu-principal" class="site-nav" data-site-nav aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="/" aria-current="page">Comparador</a></li>
+          <li><a class="nav-link" href="/calculadora-comisiones-clip/">Clip</a></li>
+          <li><a class="nav-link" href="/calculadora-comisiones-mercado-pago-point/">MP Point</a></li>
+          <li><a class="nav-link" href="/calculadora-link-de-pago-mercado-pago/">Link de pago</a></li>
+          <li><a class="nav-link" href="/clip-vs-mercado-pago/">Clip vs MP</a></li>
+          <li><a class="nav-link" href="/meses-sin-intereses/">MSI</a></li>
+          <li><a class="nav-link" href="/cuanto-cobrar-para-recibir/">Modo inverso</a></li>
+          <li><a class="nav-link" href="/preguntas-frecuentes/">FAQ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido-principal" class="container">
+    <section class="hero">
+      <h1>Comparador de comisiones de terminales en México</h1>
+      <p class="hero-lead">Calcula al centavo cuánto te descuentan de comisión, cargo fijo e IVA en Clip, Mercado Pago Point, Link de pago, SPEI u otra terminal bancaria. Gratis, sin registro y con tarifas editables.</p>
+      <div class="meta-strip">
+        <span class="meta-tag"><span class="meta-dot" aria-hidden="true"></span> Tarifas verificadas el 22 de diciembre de 2026</span>
+        <span>Montos en pesos mexicanos (MXN)</span>
+        <span>100 % en tu navegador</span>
+      </div>
+    </section>
+
+    <section class="tool-shell" data-widget="full-suite" aria-label="Suite interactiva de comisiones">
+      <div class="tab-bar" role="tablist" aria-label="Modos de cálculo">
+        <button class="tab-btn" type="button" role="tab" id="tab-comparador" data-tab="comparador" aria-selected="true" aria-controls="panel-comparador">Comparador de ventas</button>
+        <button class="tab-btn" type="button" role="tab" id="tab-inverso" data-tab="inverso" aria-selected="false" aria-controls="panel-inverso">¿Cuánto cobro? (Inverso)</button>
+        <button class="tab-btn" type="button" role="tab" id="tab-msi" data-tab="msi" aria-selected="false" aria-controls="panel-msi">Meses sin intereses</button>
+        <button class="tab-btn" type="button" role="tab" id="tab-ticket" data-tab="ticket" aria-selected="false" aria-controls="panel-ticket">Efecto del ticket</button>
+        <button class="tab-btn" type="button" role="tab" id="tab-proyeccion" data-tab="proyeccion" aria-selected="false" aria-controls="panel-proyeccion">Proyección mensual</button>
+      </div>
+
+      <!-- PANEL 1: COMPARADOR PRINCIPAL -->
+      <div id="panel-comparador" class="tab-panel" role="tabpanel" data-panel="comparador" aria-labelledby="tab-comparador">
+        <div class="controls-grid">
+          <div class="field">
+            <label for="tc-monto">Monto de la venta (MXN)</label>
+            <div class="input-money-wrap">
+              <span class="input-prefix" aria-hidden="true">$</span>
+              <input id="tc-monto" class="input input--money" type="number" min="0" step="0.01" value="1000" inputmode="decimal">
+            </div>
+            <div class="quick-chips" aria-label="Montos rápidos">
+              <button class="chip-btn" type="button" data-quick-monto="100">$100</button>
+              <button class="chip-btn" type="button" data-quick-monto="250">$250</button>
+              <button class="chip-btn" type="button" data-quick-monto="500">$500</button>
+              <button class="chip-btn" type="button" data-quick-monto="1000">$1,000</button>
+              <button class="chip-btn" type="button" data-quick-monto="3000">$3,000</button>
+              <button class="chip-btn" type="button" data-quick-monto="5000">$5,000</button>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="tc-montos-extra">Comparar varios montos a la vez (opcional)</label>
+            <input id="tc-montos-extra" class="input" type="text" placeholder="Ej. 100, 350, 1500, 5000">
+            <span class="field-hint">Separa montos con comas para ver una tabla comparativa adicional.</span>
+          </div>
+        </div>
+
+        <div class="controls-grid controls-grid--3">
+          <div class="field">
+            <label for="tc-clip-variant">Tarifa Clip</label>
+            <select id="tc-clip-variant" class="select">
+              <option value="regular">Regular: 2.99 % + $1 + IVA</option>
+              <option value="promo">Promocional: 2.59 % + $1 + IVA ($968.80 en $1,000)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="tc-mpp-variant">Tasa Mercado Pago Point</label>
+            <select id="tc-mpp-variant" class="select">
+              <option value="3.50">Estándar: 3.50 % + IVA</option>
+              <option value="3.20">Volumen: 3.20 % + IVA</option>
+              <option value="2.99">Preferencial: 2.99 % + IVA</option>
+              <option value="2.79">Alto volumen: 2.79 % + IVA</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="tc-mpl-variant">Disponibilidad MP Link de pago</label>
+            <select id="tc-mpl-variant" class="select">
+              <option value="instant">Al instante: 3.49 % + $4 + IVA</option>
+              <option value="days7">En 7 días: 3.19 % + $4 + IVA</option>
+              <option value="days30">En 30 días: 2.95 % + $4 + IVA</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="tc-compare-kpis" class="kpi-strip" aria-live="polite"></div>
+
+        <div class="table-wrap">
+          <table class="data-table data-table--stack">
+            <thead>
+              <tr>
+                <th>Forma de cobro</th>
+                <th>Comisión %</th>
+                <th>Cargo fijo</th>
+                <th>IVA (16 %)</th>
+                <th>Total descontado</th>
+                <th>Lo que recibes</th>
+                <th>Costo efectivo</th>
+              </tr>
+            </thead>
+            <tbody id="tc-compare-tbody"></tbody>
+          </table>
+        </div>
+
+        <div id="tc-multi-amounts" class="multi-amount-wrap" hidden></div>
+
+        <details class="rate-editor">
+          <summary>Personalizar tarifas (Clip, Mercado Pago u Otra terminal bancaria)</summary>
+          <div class="rate-editor-body">
+            <p class="field-hint" style="margin:0.75rem 0 0;">Las comisiones reales cambian según tu volumen, giro y promociones activas. Edita cualquier campo y se guardará automáticamente en tu navegador (localStorage).</p>
+            <div class="rate-grid">
+              <div class="rate-card">
+                <h3>Clip terminal / Tap to Pay</h3>
+                <div class="rate-inline">
+                  <div><label for="edit-clip-rate">% comisión</label><input id="edit-clip-rate" class="input" type="number" min="0" step="0.01"></div>
+                  <div><label for="edit-clip-fixed">Fijo ($)</label><input id="edit-clip-fixed" class="input" type="number" min="0" step="0.01"></div>
+                  <div><label for="edit-clip-iva">IVA (%)</label><input id="edit-clip-iva" class="input" type="number" min="0" step="0.1"></div>
+                </div>
+              </div>
+              <div class="rate-card">
+                <h3>Mercado Pago Point</h3>
+                <div class="rate-inline">
+                  <div><label for="edit-mpp-rate">% comisión</label><input id="edit-mpp-rate" class="input" type="number" min="0" step="0.01"></div>
+                  <div><label for="edit-mpp-fixed">Fijo ($)</label><input id="edit-mpp-fixed" class="input" type="number" min="0" step="0.01"></div>
+                  <div><label for="edit-mpp-iva">IVA (%)</label><input id="edit-mpp-iva" class="input" type="number" min="0" step="0.1"></div>
+                </div>
+              </div>
+              <div class="rate-card">
+                <h3>Mercado Pago Link de pago</h3>
+                <div class="rate-inline">
+                  <div><label for="edit-mpl-rate">% comisión</label><input id="edit-mpl-rate" class="input" type="number" min="0" step="0.01"></div>
+                  <div><label for="edit-mpl-fixed">Fijo ($)</label><input id="edit-mpl-fixed" class="input" type="number" min="0" step="0.01"></div>
+                  <div><label for="edit-mpl-iva">IVA (%)</label><input id="edit-mpl-iva" class="input" type="number" min="0" step="0.1"></div>
+                </div>
+              </div>
+              <div class="rate-card">
+                <h3>Otra terminal (Billpocket, Zettle, Getnet, banco)</h3>
+                <div style="margin-bottom:0.4rem;">
+                  <label for="edit-otra-name" class="sr-only">Nombre de otra terminal</label>
+                  <input id="edit-otra-name" class="input" type="text" style="min-height:36px;font-size:0.88rem;" placeholder="Ej. Getnet, Zettle, Billpocket, BBVA">
+                </div>
+                <div class="rate-inline">
+                  <div><label for="edit-otra-rate">% comisión</label><input id="edit-otra-rate" class="input" type="number" min="0" step="0.01"></div>
+                  <div><label for="edit-otra-fixed">Fijo ($)</label><input id="edit-otra-fixed" class="input" type="number" min="0" step="0.01"></div>
+                  <div><label for="edit-otra-iva">IVA (%)</label><input id="edit-otra-iva" class="input" type="number" min="0" step="0.1"></div>
+                </div>
+              </div>
+            </div>
+            <div class="btn-row">
+              <button id="tc-reset-rates" class="btn btn--ghost" type="button">Restablecer tarifas del 22 dic 2026</button>
+            </div>
+          </div>
+        </details>
+
+        <div class="btn-row">
+          <button id="tc-copy-summary" class="btn btn--primary" type="button">Copiar resultado</button>
+          <button id="tc-share-whatsapp" class="btn btn--whatsapp" type="button">Compartir por WhatsApp</button>
+          <button id="tc-copy-link" class="btn" type="button">Copiar enlace con estos valores</button>
+          <span id="tc-share-feedback" class="copy-feedback" role="status" aria-live="polite"></span>
+        </div>
+      </div>
+
+      <!-- PANEL 2: MODO INVERSO -->
+      <div id="panel-inverso" class="tab-panel" role="tabpanel" data-panel="inverso" aria-labelledby="tab-inverso" hidden>
+        <div class="controls-grid">
+          <div class="field">
+            <label for="tc-neto-objetivo">Quiero recibir neto en mi cuenta (MXN)</label>
+            <div class="input-money-wrap">
+              <span class="input-prefix" aria-hidden="true">$</span>
+              <input id="tc-neto-objetivo" class="input input--money" type="number" min="0" step="0.01" value="1000" inputmode="decimal">
+            </div>
+            <div class="quick-chips">
+              <button class="chip-btn" type="button" data-quick-neto="200">$200</button>
+              <button class="chip-btn" type="button" data-quick-neto="500">$500</button>
+              <button class="chip-btn" type="button" data-quick-neto="1000">$1,000</button>
+              <button class="chip-btn" type="button" data-quick-neto="2500">$2,500</button>
+              <button class="chip-btn" type="button" data-quick-neto="5000">$5,000</button>
+            </div>
+          </div>
+          <div class="callout callout--warn" style="margin:0;">
+            <strong>Importante sobre precios en México:</strong> integra el costo de cobro directamente en tu lista de precios. Cobrar un recargo separado al cliente por pagar con tarjeta viola el art. 7 Bis de la LFPC (<a href="/guias/cobrar-extra-por-pagar-con-tarjeta/">ver guía Profeco</a>).
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="data-table data-table--stack">
+            <thead>
+              <tr>
+                <th>Forma de cobro</th>
+                <th>Precio de lista necesario</th>
+                <th>Comisión</th>
+                <th>IVA (16 %)</th>
+                <th>Total descontado</th>
+                <th>Recibes neto</th>
+                <th>Diferencia vs neto</th>
+              </tr>
+            </thead>
+            <tbody id="tc-inverse-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- PANEL 3: MESES SIN INTERESES -->
+      <div id="panel-msi" class="tab-panel" role="tabpanel" data-panel="msi" aria-labelledby="tab-msi" hidden>
+        <div class="controls-grid controls-grid--4">
+          <div class="field">
+            <label for="tc-msi-monto">Monto de la venta (MXN)</label>
+            <div class="input-money-wrap">
+              <span class="input-prefix" aria-hidden="true">$</span>
+              <input id="tc-msi-monto" class="input input--money" type="number" min="0" step="0.01" value="3000" inputmode="decimal">
+            </div>
+          </div>
+          <div class="field">
+            <label for="tc-msi-provider">Proveedor</label>
+            <select id="tc-msi-provider" class="select">
+              <option value="clip">Clip (base 2.99 % + $1)</option>
+              <option value="mp_point">Mercado Pago Point</option>
+              <option value="mp_link">Mercado Pago Link de pago</option>
+              <option value="otra">Otra terminal</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="tc-msi-plazo">Plazo destacado</label>
+            <select id="tc-msi-plazo" class="select">
+              <option value="3">3 meses sin intereses</option>
+              <option value="6">6 meses sin intereses</option>
+              <option value="9">9 meses sin intereses</option>
+              <option value="12">12 meses sin intereses</option>
+              <option value="18">18 meses sin intereses</option>
+              <option value="24">24 meses sin intereses</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="tc-msi-surcharge">Sobretasa editable del plazo (%)</label>
+            <div class="input-money-wrap">
+              <input id="tc-msi-surcharge" class="input input--pct" type="number" min="0" step="0.01">
+              <span class="input-suffix" aria-hidden="true">%</span>
+            </div>
+          </div>
+        </div>
+
+        <p id="tc-msi-base-note" class="field-hint" style="margin:0 0 0.75rem;"></p>
+        <div id="tc-msi-kpis" class="kpi-strip" aria-live="polite"></div>
+
+        <div class="table-wrap">
+          <table class="data-table data-table--stack">
+            <thead>
+              <tr>
+                <th>Plazo MSI</th>
+                <th>Mensualidad cliente</th>
+                <th>Comisión + IVA</th>
+                <th>Lo que recibes</th>
+                <th>Costo extra vs contado</th>
+                <th>Costo efectivo</th>
+                <th>Precio sugerido (mismo neto)</th>
+              </tr>
+            </thead>
+            <tbody id="tc-msi-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- PANEL 4: EFECTO DEL TICKET -->
+      <div id="panel-ticket" class="tab-panel" role="tabpanel" data-panel="ticket" aria-labelledby="tab-ticket" hidden>
+        <p style="margin-top:0;color:var(--ink-secondary);">Cuando una terminal cobra un cargo fijo ($1 en Clip o $4 en Link de pago), su peso porcentual se dispara en ventas pequeñas y disminuye en tickets grandes.</p>
+        <div id="tc-ticket-chart" class="bar-chart"></div>
+        <div class="table-wrap">
+          <table class="data-table data-table--stack">
+            <thead>
+              <tr>
+                <th>Monto del ticket</th>
+                <th>Clip</th>
+                <th>MP Point</th>
+                <th>MP Link</th>
+                <th>Otra terminal</th>
+              </tr>
+            </thead>
+            <tbody id="tc-ticket-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- PANEL 5: PROYECCIÓN MENSUAL -->
+      <div id="panel-proyeccion" class="tab-panel" role="tabpanel" data-panel="proyeccion" aria-labelledby="tab-proyeccion" hidden>
+        <div class="controls-grid controls-grid--4">
+          <div class="field">
+            <label for="tc-ventas-mes">Ventas con tarjeta al mes</label>
+            <input id="tc-ventas-mes" class="input" type="number" min="0" step="1" value="80">
+          </div>
+          <div class="field">
+            <label for="tc-ticket-prom">Ticket promedio (MXN)</label>
+            <div class="input-money-wrap">
+              <span class="input-prefix" aria-hidden="true">$</span>
+              <input id="tc-ticket-prom" class="input input--money" type="number" min="0" step="1" value="450">
+            </div>
+          </div>
+          <div class="field">
+            <label for="tc-pct-msi">% de ventas a MSI</label>
+            <div class="input-money-wrap">
+              <input id="tc-pct-msi" class="input input--pct" type="number" min="0" max="100" step="1" value="20">
+              <span class="input-suffix" aria-hidden="true">%</span>
+            </div>
+          </div>
+          <div class="field">
+            <label for="tc-proj-plazo">Plazo MSI promedio</label>
+            <select id="tc-proj-plazo" class="select">
+              <option value="3">3 MSI</option>
+              <option value="6" selected>6 MSI</option>
+              <option value="9">9 MSI</option>
+              <option value="12">12 MSI</option>
+              <option value="18">18 MSI</option>
+              <option value="24">24 MSI</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="tc-proj-kpis" class="kpi-strip" aria-live="polite"></div>
+
+        <div class="table-wrap">
+          <table class="data-table data-table--stack">
+            <thead>
+              <tr>
+                <th>Proveedor</th>
+                <th>Costo contado</th>
+                <th>Costo MSI</th>
+                <th>Costo mensual total</th>
+                <th>Recibes al mes</th>
+                <th>Costo anual</th>
+                <th>Tasa efectiva</th>
+              </tr>
+            </thead>
+            <tbody id="tc-proj-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="transparency-box">
+        <p><strong>Aviso de transparencia e independencia:</strong> TerminalClaro MX es una herramienta informativa independiente sin afiliación, patrocinio ni relación comercial con Clip ni con Mercado Pago. Los nombres se usan únicamente de manera descriptiva. Los resultados son estimaciones; verifica siempre la tarifa vigente directamente en la app o contrato de tu proveedor.</p>
+        <p><strong>Fuentes oficiales (tarifas verificadas el 22 de diciembre de 2026):</strong></p>
+        <ul class="source-list">
+          <li>Clip: <a href="https://www.clip.mx/como-funciona-clip/calculadora-clip" target="_blank" rel="noopener noreferrer">Calculadora de comisiones Clip</a> y <a href="https://ayuda.clip.mx/s/article/tarifa-comisiones-msi-clip" target="_blank" rel="noopener noreferrer">tarifas MSI Clip</a>.</li>
+          <li>Mercado Pago: <a href="https://www.mercadopago.com.mx/herramientas-para-vender/lectores-point" target="_blank" rel="noopener noreferrer">Lectores Point</a> y <a href="https://www.mercadopago.com.mx/herramientas-para-vender/link-de-pago" target="_blank" rel="noopener noreferrer">Link de pago Mercado Pago</a>.</li>
+          <li>SPEI: <a href="https://www.banxico.org.mx/servicios/sistema-pagos-electronicos-in.html" target="_blank" rel="noopener noreferrer">Banco de México (Banxico)</a>.</li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="editorial-layout">
+      <article class="prose">
+        <h2>Cómo calcular cuánto recibes realmente al cobrar con tarjeta en México</h2>
+        <p>Para cualquier pequeño negocio, cafetería, estética, taller, consultorio o tienda en línea por WhatsApp en México, aceptar pagos con tarjeta aumenta el ticket promedio y evita perder clientes que ya no cargan efectivo. Sin embargo, el error más común al fijar precios consiste en restar únicamente el porcentaje anunciado por la terminal y olvidar dos factores que reducen el depósito real: el <strong>cargo fijo por operación</strong> y el <strong>16 % de IVA sobre la comisión</strong>.</p>
+        <p>En <strong>TerminalClaro MX</strong> reunimos en un solo lugar las fórmulas reales con redondeo a dos centavos para que compares lado a lado Clip, Mercado Pago Point, Link de pago de Mercado Pago, transferencias SPEI y cualquier terminal bancaria tradicional como BBVA, Banorte, Santander Getnet, Billpocket o Zettle. Todas las tarifas precargadas fueron verificadas el 22 de diciembre de 2026 y puedes modificarlas libremente si tu cuenta tiene una promoción temporal o una tasa negociada por volumen.</p>
+
+        <h2>Fórmulas exactas que aplica el comparador</h2>
+        <div class="formula-box">
+          Comisión = (Monto × Porcentaje) + Cargo fijo<br>
+          IVA = Comisión × 0.16<br>
+          Lo que recibes = Monto − Comisión − IVA<br>
+          Precio inverso = (Neto deseado + Cargo fijo × 1.16) / (1 − Porcentaje × 1.16)
+        </div>
+        <p>El redondeo a dos decimales se aplica sobre la comisión y sobre el IVA antes de restarlos al monto cobrado, replicando el comportamiento reportado por la calculadora oficial de Clip y por los estados de cuenta de Mercado Pago en México.</p>
+
+        <h2>Ejemplos resueltos al centavo (tarifas verificadas el 22 de diciembre de 2026)</h2>
+        <h3>1. Venta de $1,000.00 MXN de contado en terminal física</h3>
+        <ul>
+          <li><strong>Clip tarifa regular (2.99 % + $1 + IVA):</strong> la comisión porcentual es de $29.90 más $1.00 fijo = <strong>$30.90</strong>. El 16 % de IVA sobre $30.90 equivale a $4.944, que redondeado queda en <strong>$4.94</strong>. Total descontado: $35.84. <strong>Recibes $964.16</strong> (costo efectivo de 3.58 %).</li>
+          <li><strong>Clip tarifa promocional (2.59 % + $1 + IVA):</strong> para cuentas elegibles a la promoción vigente en diciembre de 2026, la comisión es $25.90 + $1.00 = $26.90; el IVA es $4.304 → $4.30; total descontado $31.20. <strong>Recibes $968.80</strong> (costo efectivo de 3.12 %).</li>
+          <li><strong>Mercado Pago Point estándar (3.50 % + IVA, sin cargo fijo):</strong> la comisión es de $35.00 y el IVA de $5.60; total descontado $40.60. <strong>Recibes $959.40</strong> (costo efectivo de 4.06 %). Si tu cuenta ya bajó a 2.99 % + IVA por volumen, recibes $965.32, superando a Clip regular porque no paga el peso fijo.</li>
+          <li><strong>Transferencia SPEI (0 %):</strong> no tiene comisión ni IVA de procesamiento; <strong>recibes $1,000.00 íntegros</strong> en segundos.</li>
+        </ul>
+
+        <h3>2. Venta pequeña de $100.00 MXN por Link de pago</h3>
+        <p>En cobros a distancia enviados por WhatsApp o redes sociales, el <strong>Link de pago de Mercado Pago</strong> con dinero al instante cobra <strong>3.49 % + $4.00 + IVA</strong>. En una venta de $100.00, la comisión suma $3.49 + $4.00 = $7.49, más $1.20 de IVA ($1.1984 redondeado), dando un descuento total de $8.69. Al final <strong>recibes $91.31</strong>, lo que representa un costo efectivo de <strong>8.69 %</strong>. Por eso, en tickets menores a $200, conviene ofrecer SPEI o revisar el impacto del cargo fijo en la pestaña <em>Efecto del ticket</em>.</p>
+
+        <h3>3. Venta a Meses Sin Intereses (MSI) de $3,000.00 MXN</h3>
+        <p>Cuando activas MSI, tu cliente divide su pago en mensualidades sin interés, pero el comercio absorbe una sobretasa bancaria además de la comisión base y el IVA. Por ejemplo, en <strong>Mercado Pago Point (base 3.50 %)</strong>, una venta de $3,000.00 a <strong>3 MSI</strong> suma 4.69 % de sobretasa (8.19 % total antes de IVA): la comisión es de $245.70 y el IVA de $39.31, así que <strong>recibes $2,714.99</strong>. Si el cliente elige <strong>12 MSI</strong> (+12.89 %, es decir 16.39 % antes de IVA), se descuentan $491.70 de comisión más $78.67 de IVA y <strong>recibes $2,429.63</strong>. Puedes profundizar con todos los plazos en nuestra <a href="/meses-sin-intereses/">calculadora de Meses Sin Intereses</a>.</p>
+
+        <h2>¿Cuándo conviene Clip y cuándo conviene Mercado Pago Point?</h2>
+        <p>Al comparar las tarifas estándar publicadas el 22 de diciembre de 2026 (Clip regular 2.99 % + $1 + IVA frente a Mercado Pago Point 3.50 % + IVA), existe un punto de equilibrio matemático exacto en <strong>$196.08 MXN</strong>:</p>
+        <ul>
+          <li>En <strong>tickets menores a $196 MXN</strong> (como cafés, panadería, propinas o compras pequeñas de mostrador), el peso fijo de Clip pesa más que la diferencia de 0.51 puntos porcentuales, por lo que <strong>Mercado Pago Point</strong> deja ligeramente más dinero.</li>
+          <li>En <strong>tickets de $197 MXN en adelante</strong>, el porcentaje más bajo de <strong>Clip regular</strong> compensa el peso fijo y deja mayor depósito neto por venta.</li>
+          <li>Sin embargo, si vendes alto volumen en Mercado Pago y tu cuenta accede a 3.20 %, 2.99 % o 2.79 % + IVA, la ventaja cambia por completo. Usa la pestaña de <em>Proyección mensual</em> o la <a href="/clip-vs-mercado-pago/">comparativa Clip vs Mercado Pago</a> para probar tus números reales.</li>
+        </ul>
+
+        <h2>Preguntas frecuentes sobre comisiones de terminales</h2>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>¿El IVA de la comisión lo puedo acreditar ante el SAT?</summary>
+            <div class="faq-answer">
+              <p>Sí, si estás dado de alta ante el SAT en un régimen que permite acreditar IVA (como Actividad Empresarial, Profesional o RESICO cumpliendo requisitos fiscales) y descargas tu factura CFDI mensual emitida por el agregador de pagos. Para flujo de efectivo inmediato, recuerda que el descuento se retiene antes de depositarte. Conoce los detalles en nuestra guía sobre <a href="/guias/iva-sobre-la-comision/">por qué el IVA encarece la comisión</a>.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>¿Puedo trasladar la comisión al cliente cuando paga con tarjeta?</summary>
+            <div class="faq-answer">
+              <p>No debes agregar un cargo extra en caja por pagar con tarjeta. La Profeco establece que eso viola el artículo 7 Bis de la Ley Federal de Protección al Consumidor. La vía legal y recomendada es calcular tus precios de lista considerando tu mezcla de pagos con tarjeta, efectivo y SPEI usando nuestra herramienta de <a href="/cuanto-cobrar-para-recibir/">cálculo inverso</a>.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>¿Por qué Clip usa 2.99 % + $1 en MSI aunque tenga tarifa promocional?</summary>
+            <div class="faq-answer">
+              <p>De acuerdo con las condiciones publicadas por Clip México, las tarifas promocionales de contado para cuentas nuevas excluyen operaciones a Meses Sin Intereses; en MSI se aplica la comisión base regular de 2.99 % + $1 más la sobretasa del plazo elegido y el 16 % de IVA.</p>
+            </div>
+          </details>
+        </div>
+      </article>
+
+      <aside aria-label="Herramientas y guías relacionadas">
+        <div class="sidebar-card">
+          <h2>Calculadoras específicas</h2>
+          <ul class="link-stack">
+            <li><a href="/calculadora-comisiones-clip/">Calculadora Clip (contado y MSI)</a></li>
+            <li><a href="/calculadora-comisiones-mercado-pago-point/">Calculadora Mercado Pago Point</a></li>
+            <li><a href="/calculadora-link-de-pago-mercado-pago/">Calculadora Link de pago MP</a></li>
+            <li><a href="/clip-vs-mercado-pago/">Comparativa Clip vs Mercado Pago</a></li>
+            <li><a href="/meses-sin-intereses/">Simulador de Meses Sin Intereses</a></li>
+            <li><a href="/cuanto-cobrar-para-recibir/">¿Cuánto cobrar para recibir $X?</a></li>
+          </ul>
+        </div>
+
+        <div class="sidebar-card">
+          <h2>Guías para tu negocio</h2>
+          <ul class="link-stack">
+            <li><a href="/guias/iva-sobre-la-comision/">Por qué el IVA encarece la comisión</a></li>
+            <li><a href="/guias/cobrar-extra-por-pagar-con-tarjeta/">Qué dice Profeco sobre recargos</a></li>
+            <li><a href="/preguntas-frecuentes/">Preguntas frecuentes (FAQ)</a></li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>TerminalClaro MX</h3>
+          <p style="margin:0;">Comparador gratuito e independiente de comisiones de terminales y cobro con tarjeta para pequeños negocios y emprendedores en México.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Calculadoras</h3>
+          <ul class="footer-links">
+            <li><a href="/">Comparador principal</a></li>
+            <li><a href="/calculadora-comisiones-clip/">Comisiones Clip</a></li>
+            <li><a href="/calculadora-comisiones-mercado-pago-point/">Mercado Pago Point</a></li>
+            <li><a href="/calculadora-link-de-pago-mercado-pago/">Link de pago MP</a></li>
+            <li><a href="/meses-sin-intereses/">Meses sin intereses</a></li>
+            <li><a href="/cuanto-cobrar-para-recibir/">Modo inverso</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Guías y comparativas</h3>
+          <ul class="footer-links">
+            <li><a href="/clip-vs-mercado-pago/">Clip vs Mercado Pago</a></li>
+            <li><a href="/guias/iva-sobre-la-comision/">IVA sobre la comisión</a></li>
+            <li><a href="/guias/cobrar-extra-por-pagar-con-tarjeta/">Profeco y recargos con tarjeta</a></li>
+            <li><a href="/preguntas-frecuentes/">Preguntas frecuentes</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Información legal</h3>
+          <ul class="footer-links">
+            <li><a href="/acerca-de/">Acerca de</a></li>
+            <li><a href="/contacto/">Contacto</a></li>
+            <li><a href="/privacidad/">Aviso de privacidad</a></li>
+            <li><a href="/terminos/">Términos y descargo</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>Tarifas de referencia verificadas el 22 de diciembre de 2026. Sitio independiente sin afiliación con Clip ni Mercado Pago.</div>
+        <div>© 2026 TerminalClaro MX · Herramienta 100 % estática en tu navegador (MXN).</div>
+      </div>
+    </div>
+  </footer>
+
+  <script defer src="/assets/js/calc-engine.js"></script>
+  <script defer src="/assets/js/app.js"></script>
+</body>
+</html>

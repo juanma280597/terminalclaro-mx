@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="TerminalClaro MX">
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="#0A6B4B"/>
+  <rect x="16" y="13" width="32" height="38" rx="5" fill="#FFFFFF"/>
+  <rect x="21" y="18" width="22" height="12" rx="2.5" fill="#E6F4EE"/>
+  <path d="M25 24h8m-8 3h13" stroke="#0A6B4B" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="24" cy="37" r="2.2" fill="#0A6B4B"/>
+  <circle cx="32" cy="37" r="2.2" fill="#0A6B4B"/>
+  <circle cx="40" cy="37" r="2.2" fill="#0A6B4B"/>
+  <circle cx="24" cy="44" r="2.2" fill="#0A6B4B"/>
+  <circle cx="32" cy="44" r="2.2" fill="#0A6B4B"/>
+  <rect x="38" y="41.8" width="4.4" height="4.4" rx="1.2" fill="#C25E00"/>
+</svg>
